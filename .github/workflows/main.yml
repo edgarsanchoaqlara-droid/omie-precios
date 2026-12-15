@@ -3,6 +3,9 @@ name: Actualizar precios OMIE
 on:
   workflow_dispatch:
 
+  repository_dispatch:
+    types: [actualizar_omie]
+
   schedule:
     - cron: "7,22,37,52 * * * *"
 
